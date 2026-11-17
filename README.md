@@ -117,9 +117,6 @@ I'm a **Full Stack Developer** who loves building **scalable, production-ready b
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=huzaifa-ameeer&show_icons=true&theme=tokyonight&hide_border=true&title_color=36BCF7&icon_color=36BCF7&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huzaifa-ameeer&layout=compact&theme=tokyonight&hide_border=true&title_color=36BCF7&text_color=c9d1d9&bg_color=0d1117&langs_count=8" alt="Top Languages" />
-
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=huzaifa-ameeer&theme=tokyonight&hide_border=true&background=0D1117&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7" alt="GitHub Streak" />
